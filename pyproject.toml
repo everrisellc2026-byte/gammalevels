@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gammalevels"
+version = "0.1.0"
+description = "Gamma exposure (GEX) levels from options chains: call wall, put wall, zero-gamma flip, mapped to ES/NQ futures."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["options", "gamma", "gex", "gamma-exposure", "futures", "trading", "quant"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["numpy>=1.22", "pandas>=1.5", "scipy>=1.8"]
+
+[project.optional-dependencies]
+yahoo = ["yfinance>=0.2"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+gammalevels = "gammalevels.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gammalevels"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
