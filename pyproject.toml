@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Gamma exposure (GEX) levels from options chains: call wall, put wall, zero-gamma flip, mapped to ES/NQ futures."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["options", "gamma", "gex", "gamma-exposure", "futures", "trading", "quant"]
 classifiers = [
   "Programming Language :: Python :: 3",
