@@ -5,7 +5,7 @@ Thanks for helping. Small fixes are as welcome as big features.
 ## Set up
 
 ```bash
-git clone https://github.com/<owner>/gammalevels
+git clone https://github.com/everrisellc2026-byte/gammalevels
 cd gammalevels
 pip install -e ".[dev,yahoo]"
 pytest

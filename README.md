@@ -24,7 +24,7 @@ pip install "gammalevels[yahoo]"   # + fetch chains from Yahoo Finance
 Until it is on PyPI, install from GitHub:
 
 ```bash
-pip install "git+https://github.com/<owner>/gammalevels"
+pip install "git+https://github.com/everrisellc2026-byte/gammalevels"
 ```
 
 ## Use it from the command line
